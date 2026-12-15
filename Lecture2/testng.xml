@@ -1,0 +1,14 @@
+<suite name="My Suite">
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="Smoke"/> //აქ ვწერ რა group-იც მინდა რომ გაეშვას.
+                <include name="Regression"/>
+            </run>
+        </groups>
+        <classes> //აქ ვწერ იმ java class რომელიც მინდა გაეშვას
+            <class name="org.example.AppTest"/>
+            <class name="org.example.SmokeReg"/>
+        </classes>
+    </test>
+</suite>
